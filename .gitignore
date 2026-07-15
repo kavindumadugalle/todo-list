@@ -1,0 +1,14 @@
+.env
+/server/config/env.php
+
+node_modules
+dist
+dist-ssr
+
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+*.swp
+*.swo
